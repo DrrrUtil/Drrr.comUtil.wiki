@@ -1,4 +1,4 @@
-_Note: Take some care with this script, as some functions may result in an auto-ban (A temporary ban which lasts 1 hour.) This can happen if you try to use banning functions while not being host, or trying to ban an administrator._
+_Note: Take some care with this script, as some functions may result in an auto-ban (a temporary ban which lasts 1 hour.) This can happen if you try to use banning functions while not being host, or trying to ban an administrator._
 
 ## Custom Background
 ![alt text](https://i.imgur.com/5vC8kVF.png "Custom Background Example")
