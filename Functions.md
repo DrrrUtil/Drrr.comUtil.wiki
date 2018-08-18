@@ -44,6 +44,6 @@ This feature is for hosts only.
 ## YouTube Video Support
 ![alt text](https://i.imgur.com/MYilPAm.png "Youtube Video Support Example")
 
-**Drrr.comUtil** comes equipped with **YouTube Video Support**. Whenever you or someone else attaches a YouTube link to their post, it will automatically embed the video into the message, giving you the option to watch the video without leaving the chatroom.
+**Drrr.comUtil** comes equipped with **YouTube Video Support**. Whenever you or someone else attaches a YouTube link to their post, it will automatically embed the video into the message, giving you the option to watch the video without leaving the chatroom's tab.
 
 *Again, you are the only one able to see the embedded videos, unless other users have also installed Drrr.comUtil.*
