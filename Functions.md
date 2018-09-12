@@ -42,7 +42,17 @@ This feature is for hosts only.
 * **ON/OFF:** Turns the blacklist ON or OFF.
 
 *Note: Trying to ban an admin or moderator will get you automatically banned from the room.*
-
+##  Command Framework / Co - Host- / Moderating System
+The Moderating System will allow you to add Co - Hosts to your room, in case your afk! 
+You simply add their tripcode (without the #) to the Moderator list.
+They will be able to use the following commands: 
+* **!kick username** Kicks the user. 
+* **!ban username** Bans the user.
+* **!roomtitle string** Changes the room title.
+* **!roomdesc string** Changes the room description.
+* **!DJmode ON (or) OFF** Turns DJMode ON or OFF.
+(Replace "username" with an actual username and "string" with the room title or room description.) 
+This feature is for hosts only.
 ## YouTube Video Support
 ![alt text](https://i.imgur.com/MYilPAm.png "Youtube Video Support Example")
 
