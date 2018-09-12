@@ -53,6 +53,7 @@ They will be able to use the following commands:
 * **!roomtitle string** Changes the room title.
 * **!roomdesc string** Changes the room description.
 * **!DJmode ON (or) OFF** Turns DJMode ON or OFF.
+
 (Replace "username" with an actual username and "string" with the room title or room description.) 
 This feature is for hosts only.
 ## YouTube Video Support
